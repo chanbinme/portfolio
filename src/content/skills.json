@@ -1,12 +1,12 @@
 [
   {
-    "category": "Language & Framework",
+    "category": "Backend",
     "items": [
       "Java",
       "Spring Boot",
-      "JPA/Hibernate",
-      "Querydsl",
-      "MyBatis"
+      "Spring Security",
+      "Spring Batch",
+      "Spring Cloud Gateway (WebFlux)"
     ]
   },
   {
@@ -14,36 +14,46 @@
     "items": [
       "MySQL",
       "Oracle",
-      "MariaDB",
-      "Redis",
-      "RabbitMQ"
+      "JPA/Hibernate",
+      "Querydsl",
+      "MyBatis",
+      "RabbitMQ",
+      "Redis (Redisson)"
+    ]
+  },
+  {
+    "category": "Test & Observability",
+    "items": [
+      "JUnit 5",
+      "Mockito",
+      "Fixture Monkey",
+      "ELK",
+      "k6",
+      "Grafana",
+      "Jaeger",
+      "SonarQube",
+      "JaCoCo"
     ]
   },
   {
     "category": "Infra & DevOps",
     "items": [
       "Docker",
+      "Portainer",
       "Drone CI",
+      "GitHub Actions",
       "JEUS",
-      "GitHub Actions"
+      "WebToB"
     ]
   },
   {
     "category": "Front-end",
     "items": [
       "React",
-      "Vite",
       "TypeScript",
+      "Vite",
       "JSP",
       "jQuery"
-    ]
-  },
-  {
-    "category": "Collaboration",
-    "items": [
-      "Jira",
-      "Confluence",
-      "Dooray"
     ]
   },
   {
